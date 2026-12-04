@@ -1,8 +1,8 @@
 # Written by heed's release workflow from packaging/homebrew/heed.rb in https://github.com/heed-build/heed;
 # change it there, not here.
 cask "heed" do
-  version "0.54.5"
-  sha256 "4d10be7367e3693c496c1bbf997da217f1baf79dc5d1683d67135ecee4451349"
+  version "0.54.6"
+  sha256 "3086071f7861cee4cba165dab1208ca6c197c9209888fd525831e6ab1b8ef735"
 
   url "https://github.com/heed-build/heed/releases/download/v#{version}/Heed-arm64.zip"
   name "Heed"
